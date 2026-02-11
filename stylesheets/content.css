@@ -1,0 +1,64 @@
+*{ box-sizing: border-box;}
+html, body{ 
+width: 100%;
+overflow-x: hidden;
+height: 100%;
+background: bisque;}
+
+@font-face {
+font-family: "CarlaSansLight";
+src: url("../fonts/CarlaSansLight.ttf") format("truetype");
+font-style: Light;
+font-weight: Light;
+}
+
+p{ font-family: 'CarlaSansLight'; }
+
+#integriruemtext{
+    margin: 10% 40%;
+}
+
+
+.box{
+    width: 6vw;
+    height: 6vw;
+    background: lightblue;
+    margin: 1vw;
+    text-align: center;
+    line-height: 6vw;
+    font-size: 2vw;
+    cursor: pointer;
+    position: relative;
+}
+
+.box1{
+    width: 6vw;
+    height: 6vw;
+    background: lightblue;
+    margin: 1vw;
+    text-align: center;
+    line-height: 6vw;
+    font-size: 2vw;
+    cursor: pointer;
+    color: azure;
+    position: relative;
+}
+
+.s1{
+    display: flex;
+    flex-wrap: wrap;
+    width: 90vw;
+    margin-left: 5vw ;
+}
+
+h1{
+    font-size: 3vw;
+    margin-left: 6vw ;
+}
+
+.s2{
+    display: flex;
+    flex-wrap: wrap;
+    width: 90vw;
+    margin-left: 5vw ;
+}
